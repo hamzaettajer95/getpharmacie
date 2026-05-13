@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6888D0F9-1C81-46EB-B7DD-D097AD9AA6D9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Getpharmacie</RootNamespace>
+    <AssemblyName>Getpharmacie</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>croix.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>packages\Guna.UI2.WinForms.2.0.4.7\lib\net48\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\Alerte.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\Alerte.Designer.cs">
+      <DependentUpon>Alerte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\categorie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\categorie.Designer.cs">
+      <DependentUpon>categorie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\client.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\client.Designer.cs">
+      <DependentUpon>client.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\client_vrai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\client_vrai.Designer.cs">
+      <DependentUpon>client_vrai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\docteur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\docteur.Designer.cs">
+      <DependentUpon>docteur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\list_vente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\list_vente.Designer.cs">
+      <DependentUpon>list_vente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\medicament.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\medicament.Designer.cs">
+      <DependentUpon>medicament.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\ordonnances.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\ordonnances.Designer.cs">
+      <DependentUpon>ordonnances.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\parametre\activation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\parametre\activation.Designer.cs">
+      <DependentUpon>activation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\parametre\dev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\parametre\dev.Designer.cs">
+      <DependentUpon>dev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\parametre\devloppeur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\parametre\devloppeur.Designer.cs">
+      <DependentUpon>devloppeur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\parametre\logs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\parametre\logs.Designer.cs">
+      <DependentUpon>logs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\parametre\serveer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\parametre\serveer.Designer.cs">
+      <DependentUpon>serveer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\parametre\utilisateur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\parametre\utilisateur.Designer.cs">
+      <DependentUpon>utilisateur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\sat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\sat.Designer.cs">
+      <DependentUpon>sat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\setting.Designer.cs">
+      <DependentUpon>setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\statistique.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\statistique.Designer.cs">
+      <DependentUpon>statistique.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\vente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\vente.Designer.cs">
+      <DependentUpon>vente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formee\verifier_alertes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formee\verifier_alertes.Designer.cs">
+      <DependentUpon>verifier_alertes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="LogService.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\Alerte.resx">
+      <DependentUpon>Alerte.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\categorie.resx">
+      <DependentUpon>categorie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\client.resx">
+      <DependentUpon>client.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\client_vrai.resx">
+      <DependentUpon>client_vrai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\docteur.resx">
+      <DependentUpon>docteur.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\list_vente.resx">
+      <DependentUpon>list_vente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\medicament.resx">
+      <DependentUpon>medicament.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\ordonnances.resx">
+      <DependentUpon>ordonnances.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\parametre\activation.resx">
+      <DependentUpon>activation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\parametre\dev.resx">
+      <DependentUpon>dev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\parametre\devloppeur.resx">
+      <DependentUpon>devloppeur.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\parametre\logs.resx">
+      <DependentUpon>logs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\parametre\serveer.resx">
+      <DependentUpon>serveer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\parametre\utilisateur.resx">
+      <DependentUpon>utilisateur.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\sat.resx">
+      <DependentUpon>sat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\setting.resx">
+      <DependentUpon>setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\statistique.resx">
+      <DependentUpon>statistique.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\vente.resx">
+      <DependentUpon>vente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formee\verifier_alertes.resx">
+      <DependentUpon>verifier_alertes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maison.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\analysis.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ordonnance.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medicament.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-sell-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fournisseur.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chemist-2026442__340.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\depence.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\recetteee.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\statistique.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\parametre.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\question.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\se-deconnecter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1920x1440_12665-pharmacie_des_taillades_taillades_1361551089.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\del_user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pills.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medicine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user-interface.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pro_logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\serveur.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %28361%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %28268a%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %28366%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\web-development-glyph-04-512.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Images %28523%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\category.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %28228%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_file_disk_open_searsh_loading_clipboard_1513.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\print-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\updated %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="croix.ico" />
+    <None Include="Resources\check1.png" />
+    <None Include="Resources\edit1.png" />
+    <None Include="Resources\check.png" />
+    <None Include="Resources\shield.png" />
+    <None Include="Resources\log-file.png" />
+    <None Include="Resources\client.png" />
+    <None Include="Resources\close.png" />
+    <None Include="Resources\image %28215%29.png" />
+    <None Include="Resources\Images %28522%29.png" />
+    <None Include="Resources\updated.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
