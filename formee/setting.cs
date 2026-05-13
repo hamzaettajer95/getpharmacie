@@ -104,6 +104,7 @@ namespace Getpharmacie.formee
 
         private void setting_Load(object sender, EventArgs e)
         {
+            //gdgd
             label1.Text = login.logine;
             label6.Text = Application.ProductVersion;
 
